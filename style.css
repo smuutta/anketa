@@ -1,0 +1,116 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  max-width: 550px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 25px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+h1 {
+  margin-top: 0;
+  font-size: 22px;
+  text-align: center;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+input[type="text"],
+input[type="date"],
+input[type="email"],
+input[type="tel"],
+input[type="number"],
+select,
+textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 70px;
+}
+
+.radio-group label {
+  display: inline-block;
+  font-weight: normal;
+  margin-right: 15px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background-color: #2b6cb0;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #205288;
+}
+
+.error {
+  color: #c53030;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.card {
+  display: none;
+  margin-top: 25px;
+  padding: 20px;
+  border: 1px solid #b8c7d9;
+  border-radius: 8px;
+  background-color: #f9fbfd;
+}
+
+.card h2 {
+  margin-top: 0;
+  font-size: 18px;
+}
+
+.card p {
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+.direction-highlight {
+  display: inline-block;
+  background-color: #e6f0ff;
+  color: #1a4b8c;
+  border: 1px solid #99c2ff;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+.input-error {
+  border-color: #c53030 !important;
+  background-color: #fff5f5;
+}

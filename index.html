@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Анкета абитуриента</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Анкета абитуриента</h1>
+
+  <div id="errorBox" class="error"></div>
+
+  <form id="anketaForm" novalidate>
+    <div class="form-group">
+      <label for="fio">ФИО *</label>
+      <input type="text" id="fio" placeholder="Иванов Иван Иванович" required>
+    </div>
+
+    <div class="form-group">
+      <label for="birthdate">Дата рождения *</label>
+      <input type="date" id="birthdate" required>
+    </div>
+
+    <div class="form-group">
+      <label for="email">Email *</label>
+      <input type="email" id="email" placeholder="example@mail.ru" required>
+    </div>
+
+    <div class="form-group">
+      <label for="phone">Телефон *</label>
+      <input type="tel" id="phone" placeholder="+7 (999) 123-45-67" required>
+    </div>
+
+    <div class="form-group">
+      <label for="school">Школа *</label>
+      <input type="text" id="school" placeholder="МБОУ СОШ №1" required>
+    </div>
+
+    <div class="form-group">
+      <label for="gpa">Средний балл аттестата (от 2 до 5) *</label>
+      <input type="number" id="gpa" step="0.01" min="2" max="5" placeholder="4.5" required>
+    </div>
+
+    <div class="form-group">
+      <label for="direction">Направление подготовки *</label>
+      <select id="direction" required>
+        <option value="">-- Выберите направление --</option>
+        <option value="Прикладная информатика">Прикладная информатика</option>
+        <option value="Программная инженерия">Программная инженерия</option>
+        <option value="Информационная безопасность">Информационная безопасность</option>
+        <option value="Экономика">Экономика</option>
+      </select>
+    </div>
+
+    <div class="form-group radio-group">
+      <label>Форма обучения *</label>
+      <label><input type="radio" name="studyForm" value="Очная" checked> Очная</label>
+      <label><input type="radio" name="studyForm" value="Заочная"> Заочная</label>
+      <label><input type="radio" name="studyForm" value="Дистанционная"> Дистанционная</label>
+    </div>
+
+    <div class="form-group">
+      <label for="extra">Дополнительные сведения</label>
+      <textarea id="extra" placeholder="Олимпиады, достижения, медаль и т.д."></textarea>
+    </div>
+
+    <button type="submit">Отправить анкету</button>
+  </form>
+
+  <div id="resultCard" class="card"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
